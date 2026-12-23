@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishnu Kumar Chhipa | Senior Mobile Engineer (iOS &amp; Flutter)</title>
+<meta name="claude:search" content="Personal portfolio of Vishnu Kumar Chhipa, a senior mobile engineer in Jaipur with 8 years of iOS and Flutter (mobile and web) experience. Shows skills grouped by resume focus, AI skills, work history and shipped apps such as a live interpreter calling app. Single-page developer portfolio with light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#f2f4f8;--surface:#ffffff;--ink:#0e1626;--muted:#566079;--line:#dbe0ea;--accent:#2557ff;--on-accent:#ffffff;--soft:#e6ecff;
+  --band:#0e1626;--band-ink:#e9edf7;--band-muted:#9aa5c0;--ai:#a78bfa;--danger:#e5484d;
+  --head:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0b1020;--surface:#131a2e;--ink:#eaeefb;--muted:#99a3bd;--line:#232c46;--accent:#7c9cff;--on-accent:#0b1020;--soft:#1b2748;--band:#070b16;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0b1020;--surface:#131a2e;--ink:#eaeefb;--muted:#99a3bd;--line:#232c46;--accent:#7c9cff;--on-accent:#0b1020;--soft:#1b2748;--band:#070b16;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.65;font-size:1.02rem}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:10px}
+.lede{color:var(--muted);max-width:60ch;margin:0 0 28px}
+section{padding:56px 0}
+
+nav{display:flex;align-items:center;gap:20px;padding:18px 0}
+.mono{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--head);font-weight:700}
+nav .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+nav .links a{color:var(--muted);text-decoration:none;font-weight:500}
+nav .links a:hover{color:var(--ink)}
+.theme{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer;font:inherit;font-size:.9rem}
+
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:36px 0 24px}
+.hero h1{font-size:clamp(2.6rem,8vw,4.8rem);letter-spacing:-.02em}
+.role{font-family:var(--head);font-size:clamp(1.15rem,2.6vw,1.5rem);margin:16px 0 10px;color:var(--accent)}
+.hero p.sum{color:var(--muted);max-width:52ch;margin:0 0 24px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.facts{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:var(--head);font-size:1.7rem}
+.facts span{color:var(--muted);font-size:.9rem}
+
+.phone{justify-self:center;width:250px;height:500px;border-radius:40px;border:9px solid var(--ink);background:linear-gradient(170deg,#1b2a55,#0c1226);color:#fff;padding:26px 18px;display:flex;flex-direction:column;align-items:center;position:relative}
+.phone:before{content:"";position:absolute;top:9px;width:70px;height:8px;border-radius:8px;background:rgba(255,255,255,.18)}
+.av{width:78px;height:78px;border-radius:50%;background:linear-gradient(135deg,#7c9cff,#a78bfa);margin-top:34px;display:grid;place-items:center;font-family:var(--head);font-size:1.6rem;font-weight:700}
+.phone .who{margin-top:14px;font-weight:600}
+.phone .sub{font-size:.8rem;opacity:.7}
+.wave{display:flex;gap:4px;align-items:center;height:70px;margin:30px 0 8px}
+.wave i{display:block;width:5px;border-radius:5px;background:#7c9cff;height:12px;animation:pulse 1.2s ease-in-out infinite}
+.wave i:nth-child(2n){animation-delay:.15s;background:#a78bfa}.wave i:nth-child(3n){animation-delay:.3s}.wave i:nth-child(5n){animation-delay:.45s}
+@keyframes pulse{0%,100%{height:10px}50%{height:58px}}
+.time{font-variant-numeric:tabular-nums;opacity:.85}
+.ctl{display:flex;gap:16px;margin-top:auto;margin-bottom:6px}
+.ctl i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);display:block}
+.ctl i.end{background:var(--danger)}
+.cap{grid-column:2;justify-self:center;color:var(--muted);font-size:.85rem;margin-top:-18px;text-align:center;max-width:250px}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 22px}
+.tab{background:var(--surface);border:1px solid var(--line);color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.skillrows{border-top:1px solid var(--line)}
+.skillrow{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.skillrow h3{font-size:1rem;color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--surface);border:1px solid var(--line);padding:4px 11px;border-radius:8px;font-size:.9rem}
+
+.band{background:var(--band);color:var(--band-ink)}
+.band .lede{color:var(--band-muted)}
+.aicols{display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.aicols h3{font-size:1.15rem;margin-bottom:14px}
+.band .chip{background:rgba(167,139,250,.14);border-color:transparent;color:var(--band-ink)}
+.band .next .chip{background:transparent;border:1px dashed #4a5478;color:var(--band-muted)}
+.band .small{color:var(--band-muted);font-size:.92rem;margin:14px 0 0}
+
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.tl .it{padding:0 0 28px 24px;position:relative}
+.tl .it:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl .when{color:var(--muted);font-size:.88rem}
+.tl h3{font-size:1.15rem;margin:2px 0 6px}
+.tl p{margin:0;color:var(--muted);max-width:68ch}
+
+.feature{background:var(--ink);color:var(--bg);border-radius:20px;padding:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:26px;margin-bottom:22px}
+.feature h3{font-size:1.6rem;margin-bottom:8px}
+.feature p{margin:0 0 12px;opacity:.85}
+.feature ul{margin:0;padding-left:18px;opacity:.9}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1px solid currentColor;opacity:.75;border-radius:6px;padding:2px 9px;font-size:.82rem}
+.plist .row{display:grid;grid-template-columns:230px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.plist .row:first-child{border-top:1px solid var(--line)}
+.plist h3{font-size:1.05rem}
+.plist .t{color:var(--muted);font-size:.85rem;margin-top:4px}
+.plist p{margin:0;color:var(--muted)}
+
+.contact{text-align:left}
+.contact a.mail{font-family:var(--head);font-size:clamp(1.3rem,4.5vw,2.4rem);word-break:break-word}
+footer{padding:26px 0 44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}.cap{grid-column:1}
+  .aicols,.feature{grid-template-columns:1fr}
+  .skillrow,.plist .row{grid-template-columns:1fr;gap:8px}
+  nav .links{display:none}nav{justify-content:space-between}.theme{margin-left:auto}
+}
+@media (prefers-reduced-motion:reduce){.wave i{animation:none;height:30px}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+  <div class="mono" aria-hidden="true">VC</div>
+  <div class="links"><a href="#skills">Skills</a><a href="#ai">AI</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  <button class="theme" id="themeBtn" type="button">Theme</button>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Vishnu Kumar Chhipa</h1>
+    <div class="role">Senior Mobile Engineer, iOS and Flutter</div>
+    <p class="sum">I build live mobile apps from first commit to App Store release: real-time calling, payments, maps and offline modes. Eight years in, I’m now adding full stack and AI to what I ship.</p>
+    <div class="actions">
+      <a class="btn main" href="mailto:vishnuchhipa115@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/vishnu-chhipa-693647166" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="facts">
+      <div><b>8+</b><span>years in mobile</span></div>
+      <div><b>9</b><span>apps built</span></div>
+      <div><b>iOS, Flutter</b><span>mobile and web</span></div>
+      <div><b>Jaipur</b><span>open to full-time and part-time, immediate joiner</span></div>
+    </div>
+  </div>
+  <div class="phone" role="img" aria-label="Illustration of a live audio call screen">
+    <div class="av">IC</div>
+    <div class="who">Live interpreter call</div>
+    <div class="sub">Audio and video, in real time</div>
+    <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="time">04:12</div>
+    <div class="ctl" aria-hidden="true"><i></i><i class="end"></i><i></i></div>
+  </div>
+  <p class="cap">Real-time calling is the kind of feature I’ve shipped to production.</p>
+</header>
+</div>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="lede">Pick the focus to see the skills I lead with for that kind of role.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="skillrows" id="rows"></div>
+</div></section>
+
+<section id="ai" class="band"><div class="wrap">
+  <h2>AI skills</h2>
+  <p class="lede">I use AI to build faster and I’m learning to build with it. Here is where each skill stands today.</p>
+  <div class="aicols">
+    <div>
+      <h3>In daily use</h3>
+      <div class="chips"><span class="chip">AI-assisted development</span><span class="chip">AI agents</span><span class="chip">Prompt engineering</span><span class="chip">Generative AI</span><span class="chip">Vibe coding</span><span class="chip">Local models for prototypes</span></div>
+      <p class="small">Certified in AI Agent Engineering on Udemy, December 2026. AI tools help with coding, reviews, debugging and documentation, while I own the architecture.</p>
+    </div>
+    <div class="next">
+      <h3>Learning by building</h3>
+      <div class="chips"><span class="chip">LLM API integration</span><span class="chip">RAG</span><span class="chip">Tool calling</span><span class="chip">AI-powered mobile apps</span><span class="chip">Full stack backend</span></div>
+      <p class="small">Next up: an AI-powered full stack app on top of my mobile background.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Two companies, nine years of shipping apps to real users.</p>
+  <div class="tl">
+    <div class="it"><div class="when">October 2020 to May 2026</div><h3>Senior Software Engineer, Konstant Infosolutions</h3><p>Owned production iOS and Flutter apps end to end: architecture, API and SDK integration, payments, real-time features, CI/CD, App Store releases and support. Led and mentored iOS developers and ran code reviews.</p></div>
+    <div class="it"><div class="when">October 2017 to August 2020</div><h3>iOS Application Developer, Logictrix Technologies</h3><p>Started my career building iOS apps in Swift, Objective-C and UIKit, covering API integration, debugging and Git workflows.</p></div>
+    <div class="it"><div class="when">Education</div><h3>B.C.A., Computer Applications</h3><p>Rajasthan University, Jaipur.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lede">A few of the apps I’ve built or maintained.</p>
+  <div class="feature">
+    <div>
+      <h3>Oyraa: Interpreters on Call</h3>
+      <p>A live iOS app connecting people with interpreters over audio and video. I looked after it for about two and a half years.</p>
+      <div class="tags"><span>Swift</span><span>Objective-C</span><span>Twilio</span><span>Payments</span></div>
+    </div>
+    <ul>
+      <li>Built real-time audio and video calling for a large user base</li>
+      <li>Added in-app payments with wallet, subscriptions and transaction history</li>
+      <li>Migrated major modules from Objective-C to Swift</li>
+    </ul>
+  </div>
+  <div class="plist">
+    <div class="row"><div><h3>Attain Care Therapy</h3><div class="t">Flutter, two apps, 8 months</div></div><p>Built the user app and the provider app from scratch: sign-in, API integration, state management, real-time features and payments with wallet and transaction history.</p></div>
+    <div class="row"><div><h3>E-Bike and Doctor-Patient Tracking</h3><div class="t">Flutter, Riverpod</div></div><p>Two apps built around live location, using Google Maps, background location and WebSocket updates.</p></div>
+    <div class="row"><div><h3>Hapinen</h3><div class="t">iOS, Swift, solo build, 12 months</div></div><p>Event discovery, ticketing and social app. I built the whole native app alone and released it on the App Store.</p></div>
+    <div class="row"><div><h3>DASHN, Your Smart Tailor</h3><div class="t">iOS, Swift, 12 months</div></div><p>Custom thobe tailoring with design options and 3D previews, released on the App Store.</p></div>
+    <div class="row"><div><h3>La Bodega</h3><div class="t">iOS, Swift, 6 months</div></div><p>A wine-selling app for Spanish users, including release management.</p></div>
+    <div class="row"><div><h3>Sites of History</h3><div class="t">Mobile, 8 months</div></div><p>A history tour-guide app that keeps working offline.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <h2>Let’s talk</h2>
+  <p class="lede">I’m available now for full-time or part-time work.</p>
+  <a class="mail" href="mailto:vishnuchhipa115@gmail.com">vishnuchhipa115@gmail.com</a>
+  <p><a href="https://www.linkedin.com/in/vishnu-chhipa-693647166" target="_blank" rel="noopener">linkedin.com/in/vishnu-chhipa-693647166</a></p>
+</div></section>
+
+<div class="wrap"><footer>Vishnu Kumar Chhipa, Jaipur, India</footer></div>
+
+<script>
+(function(){
+  var D={
+    "iOS":[
+      ["Languages and UI",["Swift","SwiftUI","UIKit","Objective-C","Combine","Async/Await","GCD"]],
+      ["Architecture",["MVVM","Clean Architecture","SOLID","Dependency Injection","Coordinators"]],
+      ["Data and networking",["REST APIs","WebSocket / Socket.io","Core Data","Realm","OAuth 2.0 / JWT","Firebase"]],
+      ["Real-time",["Audio/Video calling","Twilio","MapKit","Bluetooth"]],
+      ["Testing and delivery",["XCTest","XCUITest","TDD","CI/CD","Fastlane","GitHub Actions","Jenkins","SPM","CocoaPods","XcodeGen","App Store releases"]],
+      ["Security",["Keychain","Face ID / Touch ID","Mobile app security"]]
+    ],
+    "Flutter and iOS":[
+      ["Flutter",["Flutter","Dart","Flutter Web","Riverpod","HookConsumerWidget","Provider","Reusable widgets"]],
+      ["iOS",["Swift","SwiftUI","UIKit","Objective-C","Combine","Core Data"]],
+      ["Architecture",["MVVM","Clean Architecture","Dependency Injection"]],
+      ["Integration",["REST APIs","WebSocket","Firebase","Payment gateways","Google Maps and background location"]],
+      ["Real-time",["Audio/Video calling","Twilio"]],
+      ["Testing and delivery",["XCTest","CI/CD","Git"]]
+    ],
+    "Flutter":[
+      ["Core",["Flutter","Dart","Flutter Web","Riverpod","HookConsumerWidget","Provider","State management"]],
+      ["UI",["Responsive UI/UX","Reusable components","Navigation"]],
+      ["Integration",["REST APIs","WebSocket","Firebase","OAuth 2.0 / JWT","Payment gateways","Wallet and subscription billing","Google Maps and background location"]],
+      ["Architecture",["Clean Architecture","MVVM"]],
+      ["Native iOS",["Swift","SwiftUI","UIKit","Audio/Video calling","Twilio"]],
+      ["Tools",["Git","CI/CD"]]
+    ]
+  };
+  var tabs=document.getElementById('tabs'),rows=document.getElementById('rows');
+  function show(name){
+    Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute('aria-selected',b.dataset.n===name?'true':'false')});
+    rows.innerHTML='';
+    D[name].forEach(function(g){
+      var r=document.createElement('div');r.className='skillrow';
+      var h=document.createElement('h3');h.textContent=g[0];r.appendChild(h);
+      var c=document.createElement('div');c.className='chips';
+      g[1].forEach(function(s){var x=document.createElement('span');x.className='chip';x.textContent=s;c.appendChild(x)});
+      r.appendChild(c);rows.appendChild(r);
+    });
+  }
+  Object.keys(D).forEach(function(n,i){
+    var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.dataset.n=n;b.textContent=n;
+    b.addEventListener('click',function(){show(n)});tabs.appendChild(b);
+  });
+  show('iOS');
+  var root=document.documentElement;
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var dark=window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var cur=root.getAttribute('data-theme')||(dark?'dark':'light');
+    root.setAttribute('data-theme',cur==='dark'?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
